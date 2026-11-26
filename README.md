@@ -35,7 +35,7 @@ Create multiple custom configurations, choose whether each profile controls **Ai
 Depending on which mode you choose to automate, ASH MobileData requires specific system permissions to toggle network states on modern Android versions:
 
 * **For Airplane Mode (Choose one method):**
-  * **Assistant Method:** Set ASH MobileData as your device's **Default Digital Assistant App** and enable **Display over other apps** (`SYSTEM_ALERT_WINDOW`) *(optional, recommended for smoother execution)*.
+  * **Assistant Method:** Set ASH MobileData as your device's **Default Digital Assistant App**.
   * **Shizuku Method:** Grant permission via **Shizuku** (no root required).
   * *(Note: Native Root access support is currently under consideration for a future update.)*
 
